@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#000000"/>
+<svg xmlns="http://w3.org" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="38" fill="#050a12"/>
   <defs>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6ec6ff"/>
-      <stop offset="1" stop-color="#1976d2"/>
+    <linearGradient id="gTree" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="50%" stop-color="#eab85c"/>
+      <stop offset="100%" stop-color="#b88428"/>
     </linearGradient>
-    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#e6eef5"/>
-      <stop offset="1" stop-color="#64798c"/>
-    </linearGradient>
-    <radialGradient id="orb" cx="0.4" cy="0.35" r="0.8">
-      <stop offset="0" stop-color="#eaf7ff"/>
-      <stop offset="0.5" stop-color="#4fc3f7"/>
-      <stop offset="1" stop-color="#1565c0"/>
-    </radialGradient>
   </defs>
-  <path d="M36.3 21.7 A16 16 0 1 0 36.3 42.3" fill="none" stroke="url(#blue)" stroke-width="8"/>
-  <circle cx="28" cy="32" r="9" fill="#4fc3f7" opacity="0.25"/>
-  <circle cx="28" cy="32" r="5" fill="url(#orb)"/>
-  <path d="M41 14 L55 50" stroke="url(#steel)" stroke-width="7" fill="none"/>
-  <path d="M41 14 L32 40" stroke="url(#steel)" stroke-width="7" fill="none"/>
+  <g fill="none" stroke="url(#gTree)" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="5.5" d="M97 34 C82 26, 62 31, 54 45 C40 46, 31 59, 35 73 C25 83, 27 101, 40 109 C42 122, 56 129, 70 124 C78 128, 88 126, 94 120"/>
+    <path stroke-width="5.5" d="M103 34 C118 26, 138 31, 146 45 C160 46, 169 59, 165 73 C175 83, 173 101, 160 109 C158 122, 144 129, 130 124 C122 128, 112 126, 106 120"/>
+    <path stroke-width="3.6" d="M89 44 C76 42, 65 50, 66 61 C54 61, 46 70, 50 81"/>
+    <path stroke-width="3.6" d="M86 64 C73 65, 64 74, 68 85 C56 88, 52 99, 61 107"/>
+    <path stroke-width="3.6" d="M111 44 C124 42, 135 50, 134 61 C146 61, 154 70, 150 81"/>
+    <path stroke-width="3.6" d="M114 64 C127 65, 136 74, 132 85 C144 88, 148 99, 139 107"/>
+    <path stroke-width="5.5" d="M96 96 C96 118, 95 138, 88 156"/>
+    <path stroke-width="5.5" d="M104 96 C104 118, 105 138, 112 156"/>
+    <path stroke-width="3.8" d="M100 50 L100 154"/>
+    <path stroke-width="4.2" d="M88 156 C78 164, 66 168, 54 169"/>
+    <path stroke-width="4.2" d="M112 156 C122 164, 134 168, 146 169"/>
+  </g>
 </svg>
