@@ -42,10 +42,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s}
 nav.scrolled{background:rgba(2,5,10,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:var(--max);margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--text)}
-.brand svg{width:50px;height:34px}
+.brand svg{width:42px;height:42px;flex-shrink:0}
 .brand .wm{display:flex;flex-direction:column;line-height:1}
-.brand .wm b{font-size:.98rem;letter-spacing:.34em;font-weight:600}
-.brand .wm i{font-style:normal;font-size:.62rem;letter-spacing:.5em;color:var(--blue);margin-top:6px}
+.brand .wm b{font-size:1.02rem;letter-spacing:.26em;font-weight:700}
+.brand .wm i{font-style:normal;font-size:.56rem;letter-spacing:.26em;color:#f3cf7a;margin-top:5px}
 .links{display:flex;align-items:center;gap:30px}
 .links a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:.2s}
 .links a:hover{color:var(--text)}
@@ -152,29 +152,70 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <body>
 
 <!-- Shared logo gradients -->
+<!-- Shared brain-tree logo symbol & gradients -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="gC" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0d47a1"/><stop offset=".55" stop-color="#1e88e5"/><stop offset="1" stop-color="#6fd6ff"/></linearGradient>
-    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6eef7"/><stop offset=".5" stop-color="#a9bdd3"/><stop offset="1" stop-color="#4a5d72"/></linearGradient>
-    <radialGradient id="gO"><stop offset="0" stop-color="#e8fbff"/><stop offset=".45" stop-color="#6fd6ff"/><stop offset="1" stop-color="#1e88e5"/></radialGradient>
-    <radialGradient id="gH"><stop offset="0" stop-color="#4fc3f7" stop-opacity=".9"/><stop offset="1" stop-color="#4fc3f7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gTree" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="50%" stop-color="#eab85c"/>
+      <stop offset="100%" stop-color="#b88428"/>
+    </linearGradient>
+    <radialGradient id="gH">
+      <stop offset="0%" stop-color="#eab85c" stop-opacity=".45"/>
+      <stop offset="60%" stop-color="#4fc3f7" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#4fc3f7" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="brain-tree-mark" viewBox="0 0 200 200">
+      <g fill="none" stroke="url(#gTree)" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Brain-shaped outer canopy (left & right hemispheres) -->
+        <path stroke-width="4.2" d="M97 34 C82 26, 62 31, 54 45 C40 46, 31 59, 35 73 C25 83, 27 101, 40 109 C42 122, 56 129, 70 124 C78 128, 88 126, 94 120"/>
+        <path stroke-width="4.2" d="M103 34 C118 26, 138 31, 146 45 C160 46, 169 59, 165 73 C175 83, 173 101, 160 109 C158 122, 144 129, 130 124 C122 128, 112 126, 106 120"/>
+        <!-- Gyral / neural folds inside left hemisphere -->
+        <path stroke-width="2.8" d="M89 44 C76 42, 65 50, 66 61 C54 61, 46 70, 50 81"/>
+        <path stroke-width="2.8" d="M86 64 C73 65, 64 74, 68 85 C56 88, 52 99, 61 107"/>
+        <path stroke-width="2.6" d="M88 86 C77 90, 74 101, 82 109"/>
+        <!-- Gyral / neural folds inside right hemisphere -->
+        <path stroke-width="2.8" d="M111 44 C124 42, 135 50, 134 61 C146 61, 154 70, 150 81"/>
+        <path stroke-width="2.8" d="M114 64 C127 65, 136 74, 132 85 C144 88, 148 99, 139 107"/>
+        <path stroke-width="2.6" d="M112 86 C123 90, 126 101, 118 109"/>
+        <!-- Trunk & central neural stem -->
+        <path stroke-width="4.4" d="M96 96 C96 118, 95 138, 88 156"/>
+        <path stroke-width="4.4" d="M104 96 C104 118, 105 138, 112 156"/>
+        <path stroke-width="3.0" d="M100 50 L100 154"/>
+        <!-- Upper branch forks into hemispheres -->
+        <path stroke-width="3.2" d="M96 104 C86 94, 76 86, 65 82"/>
+        <path stroke-width="3.2" d="M104 104 C114 94, 124 86, 135 82"/>
+        <path stroke-width="2.8" d="M97 82 C88 70, 80 60, 72 53"/>
+        <path stroke-width="2.8" d="M103 82 C112 70, 120 60, 128 53"/>
+        <!-- Root system -->
+        <path stroke-width="3.4" d="M88 156 C78 164, 66 168, 54 169"/>
+        <path stroke-width="3.0" d="M93 156 C86 167, 78 174, 68 178"/>
+        <path stroke-width="2.8" d="M100 154 C100 166, 98 175, 95 182"/>
+        <path stroke-width="3.0" d="M107 156 C114 167, 122 174, 132 178"/>
+        <path stroke-width="3.4" d="M112 156 C122 164, 134 168, 146 169"/>
+      </g>
+      <!-- Synaptic nodes -->
+      <g fill="#ffe7a3">
+        <circle cx="72" cy="53" r="2.4"/><circle cx="128" cy="53" r="2.4"/>
+        <circle cx="65" cy="82" r="2.4"/><circle cx="135" cy="82" r="2.4"/>
+        <circle cx="100" cy="48" r="2.6"/><circle cx="82" cy="109" r="2.2"/>
+        <circle cx="118" cy="109" r="2.2"/>
+      </g>
+    </symbol>
   </defs>
 </svg>
 
 <nav id="nav">
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="Cognitive Arq Labs">
-      <svg viewBox="0 0 460 300" aria-hidden="true">
-        <path d="M236 90 A105 105 0 1 0 236 210" fill="none" stroke="url(#gC)" stroke-width="40"/>
-        <path d="M335 14 L440 270 L396 270 L318 78 Z" fill="url(#gA)"/>
-        <path d="M296 150 L322 186 L286 270 L244 270 Z" fill="url(#gA)"/>
-        <circle cx="150" cy="150" r="24" fill="url(#gO)"/>
-      </svg>
-      <span class="wm"><b>COGNITIVE</b><i>ARQ LABS</i></span>
+      <svg aria-hidden="true"><use href="#brain-tree-mark"/></svg>
+      <span class="wm"><b>COGNITIVE ARQ LABS</b><i>RESEARCH &middot; INNOVATION &middot; INSIGHT</i></span>
     </a>
     <div class="links">
       <a href="#company">Company</a>
       <a href="#episteme">Episteme</a>
+      <a href="#hypotheses">Hypotheses</a>
+      <a href="#videos">Videos</a>
       <a href="#offer">Offerings</a>
       <a href="#roadmap">Roadmap</a>
       <a href="#team">Team</a>
@@ -196,17 +237,14 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       </div>
     </div>
 
-    <!-- Animated hero mark -->
+    <!-- Animated hero brain-tree mark -->
     <div class="hero-art float">
-      <svg viewBox="-40 -30 500 360" role="img" aria-label="Cognitive Arq Labs mark">
-        <g class="ring2" opacity=".35"><circle cx="150" cy="150" r="165" fill="none" stroke="#4fc3f7" stroke-width=".8" stroke-dasharray="3 9"/></g>
-        <g class="ring" opacity=".5"><circle cx="150" cy="150" r="140" fill="none" stroke="#a9bdd3" stroke-width=".8" stroke-dasharray="1 5"/></g>
-        <g class="sat"><circle cx="150" cy="10" r="4" fill="#6fd6ff"/></g>
-        <circle class="orb-halo" cx="150" cy="150" r="52" fill="url(#gH)"/>
-        <path d="M236 90 A105 105 0 1 0 236 210" fill="none" stroke="url(#gC)" stroke-width="40"/>
-        <path d="M335 14 L440 270 L396 270 L318 78 Z" fill="url(#gA)"/>
-        <path d="M296 150 L322 186 L286 270 L244 270 Z" fill="url(#gA)"/>
-        <circle class="orb-core" cx="150" cy="150" r="24" fill="url(#gO)"/>
+      <svg viewBox="0 0 300 300" role="img" aria-label="Cognitive Arq Labs brain tree mark">
+        <g class="ring2" opacity=".4"><circle cx="150" cy="150" r="138" fill="none" stroke="#eab85c" stroke-width=".9" stroke-dasharray="3 9"/></g>
+        <g class="ring" opacity=".55"><circle cx="150" cy="150" r="118" fill="none" stroke="#4fc3f7" stroke-width=".9" stroke-dasharray="1 5"/></g>
+        <g class="sat"><circle cx="150" cy="32" r="4" fill="#ffe7a3"/></g>
+        <circle class="orb-halo" cx="150" cy="150" r="88" fill="url(#gH)"/>
+        <use href="#brain-tree-mark" x="35" y="35" width="230" height="230"/>
       </svg>
     </div>
   </div>
@@ -288,6 +326,24 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
       <div class="step reveal"><div class="dot">4</div><h3>Hinge Analysis</h3><p>Failures are traced to the exact assumption that broke, then logged so it is not repeated.</p></div>
     </div>
     <p class="lead reveal" style="margin:54px auto 0;text-align:center">Predictions are never treated as evidence. Hypotheses stay hypotheses until the world confirms them.</p>
+  </div>
+</section>
+
+<section id="hypotheses" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="kicker reveal">Published Discoveries</div>
+    <h2 class="reveal">Validated hypotheses with <span class="g">verifiable provenance.</span></h2>
+    <p class="lead reveal">Every hypothesis below passed Episteme's multi-stage adversarial RedTeam critique, symbolic verification gates, and source provenance checks.</p>
+    <div class="grid g2" id="hypotheses-grid"></div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <div class="kicker reveal">Demonstrations</div>
+    <h2 class="reveal">Watch Episteme <span class="g">in operation.</span></h2>
+    <p class="lead reveal">Unedited system walkthroughs, real-time neuro-symbolic telemetry, and autonomous hypothesis verification runs.</p>
+    <div class="grid g2" id="videos-grid"></div>
   </div>
 </section>
 
@@ -379,6 +435,39 @@ footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
 <script>
 (function(){
+<script src="hypotheses.js"></script>
+<script src="videos.js"></script>
+<script>
+(function(){
+  // render validated hypotheses
+  var hGrid = document.getElementById("hypotheses-grid");
+  if (hGrid && typeof HYPOTHESES_DATA !== "undefined") {
+    hGrid.innerHTML = HYPOTHESES_DATA.map(function(h) {
+      var doiBtn = h.doiUrl
+        ? '<a class="btn btn-g" href="' + h.doiUrl + '" target="_blank" rel="noopener noreferrer" style="margin-top:20px;padding:10px 20px;font-size:.86rem">' + (h.doiLabel || 'View Publication') + ' &rarr;</a>'
+        : '';
+      return '<div class="card reveal">' +
+        '<span class="num">' + h.id + ' &middot; ' + h.domain + ' &middot; ' + h.date + '</span>' +
+        '<h3>' + h.title + '</h3>' +
+        '<p>' + h.summary + '</p>' +
+        doiBtn +
+      '</div>';
+    }).join("");
+  }
+
+  // render YouTube videos
+  var vGrid = document.getElementById("videos-grid");
+  if (vGrid && typeof VIDEOS_DATA !== "undefined") {
+    vGrid.innerHTML = VIDEOS_DATA.map(function(v) {
+      return '<div class="card reveal">' +
+        '<span class="num">' + v.tag + ' &middot; ' + v.date + '</span>' +
+        '<h3>' + v.title + '</h3>' +
+        '<p>' + v.description + '</p>' +
+        '<a class="btn btn-p" href="' + v.youtubeUrl + '" target="_blank" rel="noopener noreferrer" style="margin-top:20px;padding:10px 22px;font-size:.86rem">Watch on YouTube &rarr;</a>' +
+      '</div>';
+    }).join("");
+  }
+
   // contact link, assembled to deter scrapers
   var link="mai"+"lto:"+"davis.jason.g"+"@"+"gmail.com";
   ["contact-btn","footer-contact"].forEach(function(id){var e=document.getElementById(id);if(e)e.href=link;});
