@@ -10,13 +10,13 @@ const HYPOTHESES_DATA = [
         date: "2026-12-24",
         sourcesCount: 8,
         redTeamScore: 92,
-        status: "Published (DOI: https://doi.org)",
+        status: "Published (DOI: https://doi.org/10.5281/zenodo.25586493)",
         abstract: "Establishes a small-data separation framework showing that bounded-rational local updates on weighted graphs outperform global uniform mixing and uninformative fixed priors under leave-one-out Brier scoring.",
         fullHypothesis: "When a two-block graph has intra-block weights exceeding inter-block weights under small sample size, single-step local updates yield a positive separation margin over global baselines.",
         methodology: "Symbolic proof paired with exact rational SymPy verification on a four-node witness and a three-node falsifying triangle.",
         powerAnalysis: "Exact rational evaluation across finite small-data configurations yielding a 0.32 separation margin.",
         provenance: [
-            "Source 1 [Verified]: Zenodo Record — https://doi.org",
+            "Source 1 [Verified]: Zenodo Record — https://doi.org/10.5281/zenodo.25586493",
             "Source 2 [Verified]: SymPy symbolic verification script (verify_hypothesis_85.py)."
         ]
     },
