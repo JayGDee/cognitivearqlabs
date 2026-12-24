@@ -6,7 +6,7 @@ const VIDEOS_DATA = [
     tag: "Research for the future and for humanity.",
     date: "2026-12-23",
     description: "Why cognitive Arq Labs? What is Episteme? What do we offer? All the answers here.",
-    videoUrl: "Cognitive_Arq_Labs.webm"
+    youtubeUrl: "https://youtu.be/Z17-i1Zor1k"
   },
   {
     title: "Episteme ACP: Full System & Architecture Walkthrough (37 Min)",
