@@ -3,6 +3,24 @@
 
 const HYPOTHESES_DATA = [
     {
+        id: "EPI-2026-0088",
+        title: "Constrained Sampling of Bridging Instruments: Structural Event Agreement, Redundancy, and Resolution Transfer",
+        domain: "Computer Science",
+        crossDomain: "Horn-Rule Logic × Information-Theoretic Epistemology",
+        date: "2026-12-27",
+        sourcesCount: 7,
+        redTeamScore: 91,
+        status: "Published (DOI: https://doi.org/10.5281/zenodo.25693028)",
+        abstract: "Proves that high surface novelty and structural event agreement are insufficient for epistemic gain in cross-domain discovery, establishing a decidable polynomial-time certificate D(Φ) requiring an independent amplification/deletion witness outside native Horn closure (c_AD ≥ 1) and sufficient instrument bit capacity (p(G) ≤ q(I*, G)).",
+        fullHypothesis: "A candidate bridging instrument I* certifies genuine epistemic Gain if and only if it emits at least one amplification- or deletion-tagged structural event outside the target domain's native Horn-rule closure (c_AD ≥ 1) and its bit capacity meets required gap precision (p(G) ≤ q(I*, G)); otherwise it certifies Loss even under maximal distance-minus-redundancy scoring.",
+        methodology: "Constructive lattice-theoretic proof of the N-Tag Admissibility Lemma and Certified Resolution Transfer Decision Theorem, paired with exact rational SymPy verification across a constructive gain witness, a dependent-novelty falsifier, and a precision-gate failure.",
+        powerAnalysis: "Exact O(m(|C| + |E(G)|) + K|C|) deterministic decision bound verified symbolically with zero stochastic sampling variance.",
+        provenance: [
+            "Source 1 [Verified]: Zenodo Record — https://doi.org/10.5281/zenodo.25693028",
+            "Source 2 [Verified]: SymPy symbolic verification script (verify_hypothesis_88.py)."
+        ]
+    },
+    {
         id: "EPI-2026-0085",
         title: "Measurement-Feedback Constraints Favor Graph-Local Uncertainty Models in Small-Data Complex Systems",
         domain: "Computer Science",
