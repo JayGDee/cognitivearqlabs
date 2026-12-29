@@ -3,6 +3,24 @@
 
 const HYPOTHESES_DATA = [
     {
+        id: "EPI-2026-0089",
+        title: "Binding-Energy Threshold Selection in Photon Interactions: Channel-Resolved Markov Branching and First-Passage Covariance Corrections Beyond Total Attenuation",
+        domain: "Physics",
+        crossDomain: "Nuclear & Particle Transport × Continuous-Time Markov Branching",
+        date: "2026-12-28",
+        sourcesCount: 7,
+        redTeamScore: 92,
+        status: "Published (DOI: https://doi.org/10.5281/zenodo.25739615)",
+        abstract: "Models single-photon cascades as a six-state continuous-time Markov branching process resolved by channel cross sections rather than aggregate attenuation μ(E), proving that local channel-dominance switches induce non-vanishing shifts in secondary-electron yield B(E) and shower covariance C(E) beyond smooth μ(E)-only parameterizations.",
+        fullHypothesis: "Across any admissible dominance crossover b_j ± δ where channel identity switches d_- → d_+, first-passage charged-secondary yield B(E) and shower covariance C(E) undergo a channel-resolved shift governed by dominant-channel offspring moment differences Δm and ΔV up to bounded return-path residuals, vanishing if and only if both explicit kernel-cancellation identities hold simultaneously.",
+        methodology: "Resolvent perturbation proof of the Local Threshold-Transfer Classification Theorem, paired with an N = 10 block-bootstrap GEANT4 11.2.2 (FTFP_BERT) calibration protocol in lead (Pb) and exact rational SymPy verification across productive witnesses and a two-channel cancellation falsifier.",
+        powerAnalysis: "Block-bootstrap Monte Carlo floor of 2 SE_B ≈ 0.003–0.004 at H = 10^6 histories per block, separated from NIST XCOM near-edge table uncertainties and (Zα)^2 Bethe–Heitler threshold shifts.",
+        provenance: [
+            "Source 1 [Verified]: Zenodo Record — https://doi.org/10.5281/zenodo.25739615",
+            "Source 2 [Verified]: SymPy symbolic verification script (verify_hypothesis_89.py)."
+        ]
+    },
+    {
         id: "EPI-2026-0088",
         title: "Constrained Sampling of Bridging Instruments: Structural Event Agreement, Redundancy, and Resolution Transfer",
         domain: "Computer Science",
