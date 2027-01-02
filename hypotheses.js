@@ -3,6 +3,21 @@
 
 const HYPOTHESES_DATA = [
     {
+        id: "EPI-2026-0091",
+        title: "Grounding Web Comprehension as Representation-Reasoning Coupling: A Finite Model-Theoretic Separator",
+        domain: "Formal Methods / AI Evaluation",
+        date: "2026-12-31",
+        redTeamScore: 59,
+        status: "Auditable Lifecycle & Verified Proof",
+        url: "https://github.com/JayGDee/Hypothesis-91",
+        summary: "Formalizes web-agent comprehension as a finite model-theoretic separation problem (σ-SEP) over two-sorted page structures P = (I, R). Proves that under incident-degree preservation, no loopless separating witness exists for n ≤ 3 (Lemma 1) and establishes n = 4 via a directed 2-switch as the strict minimum required to defeat surface-cue and degree-histogram pattern matchers (Theorem 1).",
+        artifacts: [
+          "Compiled 5-page PDF + LaTeX source",
+          "verify_hypothesis_91.py (exhaustive σ-class enumeration)",
+          "Raw SHA-256 hashed Episteme ACP export & Tier 3 self-critique"
+        ]
+    },
+    {
         id: "EPI-2026-0089",
         title: "Binding-Energy Threshold Selection in Photon Interactions: Channel-Resolved Markov Branching and First-Passage Covariance Corrections Beyond Total Attenuation",
         domain: "Physics",
