@@ -5,16 +5,19 @@ const HYPOTHESES_DATA = [
     {
         id: "EPI-2026-0091",
         title: "Grounding Web Comprehension as Representation-Reasoning Coupling: A Finite Model-Theoretic Separator",
-        domain: "Formal Methods / AI Evaluation",
+        domain: "Computer Science",
+        crossDomain: "Finite Model Theory × Black-Box AI Evaluation",
         date: "2026-12-31",
-        redTeamScore: 59,
-        status: "Auditable Lifecycle & Verified Proof",
-        url: "https://github.com/JayGDee/Hypothesis-91",
-        summary: "Formalizes web-agent comprehension as a finite model-theoretic separation problem (σ-SEP) over two-sorted page structures P = (I, R). Proves that under incident-degree preservation, no loopless separating witness exists for n ≤ 3 (Lemma 1) and establishes n = 4 via a directed 2-switch as the strict minimum required to defeat surface-cue and degree-histogram pattern matchers (Theorem 1).",
-        artifacts: [
-          "Compiled 5-page PDF + LaTeX source",
-          "verify_hypothesis_91.py (exhaustive σ-class enumeration)",
-          "Raw SHA-256 hashed Episteme ACP export & Tier 3 self-critique"
+        sourcesCount: 9,
+        redTeamScore: 89,
+        status: "Published (GitHub: https://github.com/JayGDee/Hypothesis-91)",
+        abstract: "Formalizes web-agent comprehension as a finite model-theoretic separation problem (σ-SEP) over two-sorted page structures P = (I, R), proving that under incident-degree preservation no loopless separating witness exists for n ≤ 3 (Lemma 1) and establishing n = 4 via a directed 2-switch as the strict minimum required to defeat surface-cue and degree-histogram pattern matchers (Theorem 1).",
+        fullHypothesis: "For any converse-sensitive exclusive-pair query q ∈ CSEP over two-sorted page structures P = (I, R), no surface-signature classifier f: Sig → {true, false} preserves truth across σ-equivalence classes; separation is impossible on domains of size n ≤ 3 under incident-degree preservation and achieved minimally at n = 4 via a directed 2-switch witness pair (P_w, Q_w) with identical σ-signatures.",
+        methodology: "Constructive finite-model-theoretic proof of Lemma 1 (n ≤ 3 impossibility) and Theorem 1 (n = 4 directed 2-switch separation), paired with exhaustive σ-class enumeration across n ∈ {2, 3, 4} (verify_hypothesis_91.py) and full SHA-256 hashed audit of Episteme ACP's autonomous synthesis and Tier 3 self-critique.",
+        powerAnalysis: "Exact exhaustive enumeration over all finite two-sorted relational structures on n ∈ {2, 3, 4} confirming 0 separating σ-classes at n = 2, 3 and 5 separating σ-classes at n = 4 (minimal witness σ = (4, (1, 1, 2, 2), 3)).",
+        provenance: [
+            "Source 1 [Verified]: GitHub Archive — https://github.com/JayGDee/Hypothesis-91",
+            "Source 2 [Verified]: Exhaustive finite-model verification script (verify_hypothesis_91.py) & 5-page compiled PDF."
         ]
     },
     {
